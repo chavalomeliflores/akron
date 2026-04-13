@@ -1,0 +1,5 @@
+{
+  "name": "Análisis Económico Mundial Akron",
+  "description": "Una aplicación web interactiva que visualiza y analiza el impacto económico del Mundial en los negocios locales alrededor del Estadio Akron. Utiliza un mapa interactivo y gráficas para mostrar datos económicos antes, durante y después del evento.",
+  "requestFramePermissions": []
+}
